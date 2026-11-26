@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Сборы по вольной борьбе — Грозный</title>
+<style>
+:root{--bg:#0e0f12;--card:#181a20;--text:#f2f2f2;--muted:#9aa0aa;--accent:#d62828;--line:#2a2d36;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.5}
+section{padding:36px 20px;max-width:720px;margin:0 auto}
+h1{font-size:2rem;line-height:1.15;margin:0 0 12px;text-transform:uppercase}
+h2{font-size:1.4rem;margin:0 0 16px;border-left:4px solid var(--accent);padding-left:10px}
+.hero{padding-top:56px;text-align:center}
+.hero p{color:var(--muted);margin:6px 0}
+.badge{display:inline-block;background:var(--accent);padding:6px 14px;border-radius:20px;font-weight:700;margin:14px 0}
+.btn{display:block;background:var(--accent);color:#fff;text-decoration:none;text-align:center;padding:14px;border-radius:10px;font-weight:700;font-size:1.05rem;border:0;width:100%;cursor:pointer}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px}
+.card b{display:block;font-size:1.5rem;color:var(--accent)}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.row span:first-child{color:var(--muted)}
+.ph{color:#ffb703;font-weight:700}
+input{width:100%;padding:13px;margin-bottom:10px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-size:1rem}
+ul{padding-left:20px;margin:0}
+footer{text-align:center;color:var(--muted);padding:24px 20px 40px;font-size:.85rem}
+</style>
+</head>
+<body>
+<section class="hero">
+<p>Вольная борьба</p>
+<h1>Учебно-тренировочные сборы</h1>
+<p>Грозный · Академия братьев Сайтиевых</p>
+<div class="badge">1–14 января</div>
+<p>Спортивный комплекс Бувайсара Сайтиева</p>
+<br><a class="btn" href="#zayavka">Записаться</a>
+</section>
+
+<section>
+<h2>О сборах</h2>
+<div class="grid">
+<div class="card"><b>14</b>дней</div>
+<div class="card"><b>2</b>тренировки в день</div>
+<div class="card"><b>3</b>раза питание</div>
+<div class="card"><b>50 000 ₽</b>стоимость</div>
+</div>
+<p style="color:var(--muted)">Две недели интенсивной работы в Академии братьев Сайтиевых, в одном из сильнейших борцовских центров Грозного.</p>
+</section>
+
+<section>
+<h2>Распорядок дня</h2>
+<div class="row"><span>Утренняя тренировка</span><span><b>8:00–10:00</b></span></div>
+<div class="row"><span>Завтрак</span><span class="ph">[ВСТАВИТЬ время]</span></div>
+<div class="row"><span>Обед и отдых</span><span class="ph">[ВСТАВИТЬ время]</span></div>
+<div class="row"><span>Вечерняя тренировка</span><span><b>16:00–17:00</b></span></div>
+<div class="row"><span>Ужин</span><span class="ph">[ВСТАВИТЬ время]</span></div>
+</section>
+
+<section>
+<h2>Что входит в стоимость</h2>
+<ul>
+<li>Участие в сборах с 1 по 14 января</li>
+<li>Две тренировки каждый день</li>
+<li>Трёхразовое питание</li>
+<li>Проживание входит в стоимость</li>
+</ul>
+<p>Участники: <span class="ph">[ВСТАВИТЬ возраст и уровень]</span></p>
+</section>
+
+<section>
+<h2>Тренер</h2>
+<div class="card">
+<b style="color:var(--text)">Аюб</b>
+<span style="color:var(--muted)">Чемпион мира</span><br><br>
+<a href="tel:+79899261025" style="color:var(--accent);font-weight:700;text-decoration:none">8 989 926-10-25</a>
+</div>
+</section>
+
+<section id="zayavka">
+<h2>Заявка</h2>
+<input id="n" placeholder="Имя участника">
+<input id="a" placeholder="Возраст" inputmode="numeric">
+<input id="p" placeholder="Телефон" inputmode="tel">
+<button class="btn" onclick="send()">Отправить в WhatsApp</button>
+</section>
+
+<section>
+<h2>Контакты</h2>
+<div class="row"><span>Тренер Аюб</span><a href="tel:+79899261025" style="color:var(--text)">8 989 926-10-25</a></div>
+<div class="row"><span>WhatsApp</span><a href="https://wa.me/79899261025" style="color:var(--text)">Написать</a></div>
+<div class="row"><span>Адрес</span><span>г. Грозный, ул. Стадионная, 10</span></div>
+</section>
+
+<footer>Сборы по вольной борьбе · Грозный</footer>
+
+<script>
+function send(){
+var t='Здравствуйте! Заявка на сборы 1–14 января. Имя: '+document.getElementById('n').value+', возраст: '+document.getElementById('a').value+', телефон: '+document.getElementById('p').value;
+location.href='https://wa.me/79899261025?text='+encodeURIComponent(t);
+}
+</script>
+</body>
+</html>
